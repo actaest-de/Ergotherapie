@@ -6638,7 +6638,7 @@ li.nav-item .btn-white {
   .cover-2 .navbar-nav {
     margin: auto; }
     .cover-2 .navbar-nav .nav-link {
-      border-bottom: 1px solid green;
+      border-bottom: 1px solid #006600;
       color: white;
       font-weight: 500;
       text-shadow: 0 0 50px #f7f7f8;
@@ -7666,3 +7666,8 @@ li.nav-item .btn-white {
 @media screen and (min-width: 768px) {
   .img-rounded {
     max-width: 256px; } }
+
+.cover-2 .btn-insta { color: #fff; background-color: #d62976; border-color: #d62976; font-weight: 700; }
+.cover-2 .btn-insta:hover { color: #fff; background-color: #b82064; }
+.cover-2 .btn-termin { color: #fff; background-color: #006600; border-color: #006600; }
+.cover-2 .btn-termin:hover { color: #fff; background-color: #005500; }
