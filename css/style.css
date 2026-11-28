@@ -7671,3 +7671,12 @@ li.nav-item .btn-white {
 .cover-2 .btn-insta:hover { color: #fff; background-color: #b82064; }
 .cover-2 .btn-termin { color: #fff; background-color: #006600; border-color: #006600; }
 .cover-2 .btn-termin:hover { color: #fff; background-color: #005500; }
+
+/* Ergotherapie contact: normal document flow at every viewport width. */
+#contact { position: relative; background: #006600; color: #fff; padding: 3rem 0; }
+#contact > .container { position: static; margin: 0 auto !important; pointer-events: auto; background: transparent; }
+#contact h2, #contact p, #contact a { color: #fff; }
+#contact .divider { background: #fff; }
+#contact a { display: inline-block; background: #fff; color: #006600; padding: .65rem 1rem; border-radius: .25rem; font-weight: 600; text-decoration: none; }
+#contact a:hover, #contact a:focus { background: #e7f3e7; color: #004d00; text-decoration: underline; }
+#contact + .footer-5 { position: relative; clear: both; padding-top: 1.5rem; }
