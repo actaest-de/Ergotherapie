@@ -66,29 +66,29 @@
         <div class="cover-container">
           <div class="cover-inner container">
             <div class="row justify-center">
-              <div class="logo col-lg-5 mb-4 text-center">
-                <img class="img-fluid mt-4 mb-3" src="img/logo.svg" alt="Acta Est Ergotherapie">
+              <div class="logo col-lg-5 mb-4 text-center" style="align-self:flex-start;margin-top:0;padding-top:0">
+                <img class="img-fluid mt-0 mb-3" src="img/logo.svg" alt="Acta Est Ergotherapie">
                 <p style="font-size:1.35rem;font-weight:600;margin-bottom:.25rem">Antonios Chrysoulakis</p>
                 <p style="font-size:1rem">Staatlich anerkannter Ergotherapeut</p>
                 <h1 style="font-size:1.2rem;font-weight:600">Ergotherapie in Köln – Agnesviertel</h1>
               </div>
-              <div class="col-lg-6 mb-4 text-left">
+              <div class="col-lg-6 mb-4 text-left" style="align-self:flex-start;margin-top:0;padding-top:0">
                 <div style="background:#fff;color:#26352b;border-radius:12px;padding:1.25rem;max-width:560px;margin:auto">
                   <h2 style="color:#006600;font-size:1.55rem;margin-bottom:.4rem">Freie Termine zum Praxisstart</h2>
                   <p style="font-size:.95rem">Jetzt unverbindlich Interesse anmelden.</p>
-                  <form id="termininteresse" aria-describedby="termin-hinweis">
-                    <fieldset disabled>
+                  <form id="termininteresse" aria-describedby="termin-hinweis" onsubmit="return false;" autocomplete="off">
+                    <fieldset>
                     <legend style="font-size:1rem;font-weight:600">Passende Wochentage</legend>
-                    <div style="display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:.8rem"><label><input type="checkbox" name="tage" value="Mo"> Mo</label><label><input type="checkbox" name="tage" value="Di"> Di</label><label><input type="checkbox" name="tage" value="Mi"> Mi</label><label><input type="checkbox" name="tage" value="Do"> Do</label><label><input type="checkbox" name="tage" value="Fr"> Fr</label></div>
-                    <fieldset><legend style="font-size:1rem;font-weight:600">Passende Uhrzeiten</legend><div style="display:flex;flex-wrap:wrap;gap:.5rem 1rem;margin-bottom:.8rem"><label><input type="checkbox" name="zeiten" value="08:30–12:00"> 08:30–12:00</label><label><input type="checkbox" name="zeiten" value="12:00–14:00"> 12:00–14:00</label><label><input type="checkbox" name="zeiten" value="15:00–17:00"> 15:00–17:00</label></div></fieldset>
+                    <div style="display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:.45rem"><label><input type="checkbox" name="tage" value="Mo"> Mo</label><label><input type="checkbox" name="tage" value="Di"> Di</label><label><input type="checkbox" name="tage" value="Mi"> Mi</label><label><input type="checkbox" name="tage" value="Do"> Do</label><label><input type="checkbox" name="tage" value="Fr"> Fr</label></div>
+                    <fieldset><legend style="font-size:1rem;font-weight:600">Passende Uhrzeiten</legend><div style="display:flex;flex-wrap:wrap;gap:.5rem 1rem;margin-bottom:.45rem"><label><input type="checkbox" name="zeiten" value="08:30–12:00"> 08:30–12:00</label><label><input type="checkbox" name="zeiten" value="12:00–14:00"> 12:00–14:00</label><label><input type="checkbox" name="zeiten" value="15:00–17:00"> 15:00–17:00</label></div></fieldset>
                     <fieldset><legend style="font-size:1rem;font-weight:600">Verordnung vorhanden?</legend><label class="mr-3"><input type="radio" name="verordnung" value="Ja"> Ja</label><label><input type="radio" name="verordnung" value="Nein"> Nein</label></fieldset>
                     <label for="anliegen">Ihr Anliegen (kurz)</label><textarea id="anliegen" class="form-control mb-2" rows="2" maxlength="500" placeholder="Bitte keine ausführlichen medizinischen Befunde angeben."></textarea>
                     <label for="kuerzel">Erste drei Buchstaben Ihres Nachnamens</label><input id="kuerzel" class="form-control mb-2" maxlength="3" autocomplete="off">
-                    <label for="anfrage-email">E-Mail-Adresse</label><input id="anfrage-email" type="email" class="form-control mb-3" autocomplete="email">
+                    <label for="anfrage-email">E-Mail-Adresse</label><input id="anfrage-email" type="email" class="form-control mb-2" autocomplete="email">
                     <button type="button" class="btn btn-success btn-block" disabled>Interesse anmelden</button>
                     </fieldset>
                     <p id="termin-hinweis" style="font-size:.85rem;margin-top:.7rem">Ihre Anfrage stellt keine verbindliche Terminvereinbarung dar.</p>
-                    <p style="font-size:.85rem;margin-bottom:0">Das Anfrageformular wird in Kürze freigeschaltet. Bis dahin ist keine Übermittlung möglich.</p>
+                    <p style="font-size:.85rem;margin-bottom:0">Das Formular kann bereits ausprobiert werden. Eine Übermittlung ist derzeit noch nicht möglich. Bitte geben Sie noch keine persönlichen oder medizinischen Daten ein.</p>
                   </form>
                 </div>
         </div>
