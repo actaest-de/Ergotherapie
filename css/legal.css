@@ -1,0 +1,7 @@
+/* Legal pages share the site palette, header and typefaces. */
+.legal-content .container { max-width: 960px; }
+.legal-content { overflow-wrap: anywhere; }
+.legal-content h1 { color: #006600; font-size: 2rem; margin-bottom: 1rem; }
+.legal-content h2 { color: #006600; font-size: 1.35rem; margin-top: 2rem; margin-bottom: .75rem; }
+.legal-content p { font-size: 1rem; line-height: 1.65; text-align: left; }
+.legal-content a { color: #006600; text-decoration: underline; }
