@@ -68,6 +68,18 @@ a.praxis-contact svg {flex-shrink:0;color:#fff;}
  #top.cover-2 .praxis-header-logo img {position:static;height:80px !important;width:auto !important;}
 }
 </style>
+<style>
+@media(min-width:768px){
+ #top.cover-2 .praxis-header-grid {width:100%;max-width:820px;transform:none;grid-template-columns:80px minmax(0,1fr) auto;column-gap:20px;row-gap:0;margin-inline:auto;}
+ #top.cover-2 .praxis-start-note {grid-column:1/-1;text-align:center;position:relative;padding:0 0 16px;margin:0 0 10px;}
+ #top.cover-2 .praxis-start-note::after {content:"";position:absolute;bottom:0;left:4%;right:12%;height:1px;background:#006600;}
+ #top.cover-2 .praxis-header-logo img {margin:auto;}
+ #top.cover-2 .praxis-header-cta {justify-self:start;}
+}
+@media(min-width:1200px){
+ #top.cover-2 .praxis-header-grid {max-width:820px;transform:translateX(32px);}
+}
+</style>
 </head>
 <body>
 <div role="status" style="background:#006600;color:#fff;text-align:center;padding:10px 16px;font-size:1rem;font-weight:600">Unsere Praxis eröffnet demnächst. Eine Terminvereinbarung ist derzeit noch nicht möglich.</div>
