@@ -7680,3 +7680,17 @@ li.nav-item .btn-white {
 #contact a { display: inline-block; background: #fff; color: #006600; padding: .65rem 1rem; border-radius: .25rem; font-weight: 600; text-decoration: none; }
 #contact a:hover, #contact a:focus { background: #e7f3e7; color: #004d00; text-decoration: underline; }
 #contact + .footer-5 { position: relative; clear: both; padding-top: 1.5rem; }
+
+/* Accessible text links: preserve navigation and button palette. */
+.content-5:not(#contact) a[href]:not(.btn):not(.nav-link):not(.logo):not(.navbar-brand),
+.footer-5 .copyright a[href],
+section[aria-label="Datenschutzeinstellungen"] a[href] { color: #005ca9; }
+.content-5:not(#contact) a[href]:not(.btn):not(.nav-link):not(.logo):not(.navbar-brand):hover,
+.content-5:not(#contact) a[href]:not(.btn):not(.nav-link):not(.logo):not(.navbar-brand):focus,
+.footer-5 .copyright a[href]:hover,
+.footer-5 .copyright a[href]:focus,
+section[aria-label="Datenschutzeinstellungen"] a[href]:hover,
+section[aria-label="Datenschutzeinstellungen"] a[href]:focus { color: #004477; }
+.footer-5 .copyright a[href="impressum.html"],
+.footer-5 .copyright a[href="datenschutz.html"],
+section[aria-label="Datenschutzeinstellungen"] a[href="datenschutz.html"] { text-decoration: underline; }
