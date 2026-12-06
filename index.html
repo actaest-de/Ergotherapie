@@ -173,7 +173,7 @@ a.praxis-contact svg {flex-shrink:0;color:#fff;}
                 <div style="background:#fff;color:#26352b;border-radius:12px;padding:1.25rem;max-width:560px;margin:auto">
                   <h2 style="color:#006600;font-size:1.55rem;margin-bottom:.4rem">Freie Termine zum Praxisstart</h2>
                   <p style="font-size:.95rem">Jetzt unverbindlich Interesse anmelden.</p>
-                  <form id="termininteresse" aria-describedby="termin-hinweis" onsubmit="return false;" autocomplete="off">
+                  <form id="termininteresse" aria-describedby="termin-hinweis" autocomplete="off">
                     <fieldset>
                     <p style="font-size:.85rem;line-height:1.4;margin-bottom:.65rem">Mehrfachauswahl möglich. Bitte wählen Sie alle Tage und Uhrzeiten aus, die für Sie infrage kommen.</p>
                     <legend style="font-size:1rem;font-weight:600">Passende Wochentage</legend>
@@ -194,19 +194,19 @@ a.praxis-contact svg {flex-shrink:0;color:#fff;}
 <div class="row">
   <div class="col-sm-6">
     <label for="vorname-kuerzel">Erste drei Buchstaben Ihres Vornamens (optional)</label>
-    <input id="vorname-kuerzel" name="vorname_kuerzel" class="form-control mb-2" maxlength="3" autocomplete="off">
+    <input id="vorname-kuerzel" name="vorname_kuerzel" class="form-control mb-2" maxlength="3" autocomplete="off" pattern="[A-Za-zÄÖÜäöüß]{1,3}" required>
   </div>
   <div class="col-sm-6">
     <label for="kuerzel">Erste drei Buchstaben Ihres Nachnamens</label>
-    <input id="kuerzel" class="form-control mb-2" maxlength="3" autocomplete="off">
+    <input id="kuerzel" class="form-control mb-2" maxlength="3" autocomplete="off" pattern="[A-Za-zÄÖÜäöüß]{1,3}" required>
   </div>
 </div>
 
-                    <label for="anfrage-email">E-Mail-Adresse</label><input id="anfrage-email" type="email" class="form-control mb-2" autocomplete="email">
-                    <button type="button" class="btn btn-success btn-block" disabled>Interesse anmelden</button>
+                    <label for="anfrage-email">E-Mail-Adresse</label><input id="anfrage-email" type="email" class="form-control mb-2" autocomplete="email" required>
+                    <button id="termin-submit" type="submit" class="btn btn-success btn-block">Interesse anmelden</button>
                     </fieldset>
                     <p id="termin-hinweis" style="font-size:.85rem;margin-top:.7rem">Ihre Anfrage stellt keine verbindliche Terminvereinbarung dar.</p>
-                    <p style="font-size:.85rem;margin-bottom:0">Das Formular kann bereits ausprobiert werden. Eine Übermittlung ist derzeit noch nicht möglich. Bitte geben Sie noch keine persönlichen oder medizinischen Daten ein.</p>
+                    <p style="font-size:.85rem;margin-bottom:0">Testmodus: Verwenden Sie ausschließlich fiktive Angaben und die Testadresse <code>test@example.invalid</code>. Es werden keine echten Anfragen angenommen.</p><p id="termin-status" role="status" aria-live="polite" style="font-size:.85rem;margin-top:.7rem;margin-bottom:0"></p>
                   </form>
                 </div>
         </div>
@@ -261,6 +261,50 @@ a.praxis-contact svg {flex-shrink:0;color:#fff;}
 
 <script src="js/main.min.js"></script>
 <script src="js/analytics-consent.js"></script>
+
+<script>
+(() => {
+  const form = document.getElementById('termininteresse');
+  const status = document.getElementById('termin-status');
+  if (!form) return;
+  form.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    status.textContent = 'Wird im Testmodus übermittelt …';
+    const email = document.getElementById('anfrage-email').value.trim();
+    if (!email.toLowerCase().endsWith('@example.invalid')) {
+      status.textContent = 'Für den Testmodus ist ausschließlich test@example.invalid zulässig.';
+      return;
+    }
+    const selectedSalutation = form.querySelector('input[name="anrede"]:checked')?.value || 'Ohne Anrede';
+    const prescription = form.querySelector('input[name="verordnung"]:checked')?.value;
+    const payload = {
+      test_record: true,
+      salutation: selectedSalutation,
+      first_name_initials: document.getElementById('vorname-kuerzel').value.trim(),
+      surname_initials: document.getElementById('kuerzel').value.trim(),
+      preferred_days: [...form.querySelectorAll('input[name="tage"]:checked')].map((el) => el.value),
+      preferred_time_blocks: [...form.querySelectorAll('input[name="zeiten"]:checked')].map((el) => el.value),
+      prescription_status: prescription === 'Ja' ? 'vorhanden' : prescription === 'Nein' ? 'nicht_vorhanden' : 'unklar',
+      concern: document.getElementById('anliegen').value.trim(),
+      email
+    };
+    try {
+      const response = await fetch('https://zhdgwbtbwbmqxkrhbyqq.supabase.co/functions/v1/contact-inbox-test', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'x-test-mode': '1' },
+        body: JSON.stringify(payload)
+      });
+      const result = await response.json();
+      if (!response.ok) throw new Error(result.error || 'Übermittlung fehlgeschlagen');
+      status.textContent = 'Testanfrage erfolgreich übermittelt. Sie bleibt im privaten Test-Posteingang.';
+      form.reset();
+    } catch (error) {
+      status.textContent = 'Testübermittlung fehlgeschlagen. Bitte prüfen Sie die Testadresse und versuchen Sie es erneut.';
+    }
+  });
+})();
+</script>
+
 </body>
 
 </html>
