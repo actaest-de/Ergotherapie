@@ -181,7 +181,27 @@ a.praxis-contact svg {flex-shrink:0;color:#fff;}
                     <fieldset><legend style="font-size:1rem;font-weight:600">Passende Uhrzeiten</legend><div style="display:flex;flex-wrap:wrap;gap:.5rem 1rem;margin-bottom:.45rem"><label><input type="checkbox" name="zeiten" value="08:30–12:00"> 08:30–12:00</label><label><input type="checkbox" name="zeiten" value="12:00–14:00"> 12:00–14:00</label><label><input type="checkbox" name="zeiten" value="15:00–17:00"> 15:00–17:00</label></div></fieldset>
                     <fieldset><legend style="font-size:1rem;font-weight:600">Verordnung vorhanden?</legend><label class="mr-3"><input type="radio" name="verordnung" value="Ja"> Ja</label><label><input type="radio" name="verordnung" value="Nein"> Nein</label></fieldset>
                     <label for="anliegen">Ihr Anliegen (kurz)</label><textarea id="anliegen" class="form-control mb-2" rows="2" maxlength="500" placeholder="Bitte keine ausführlichen medizinischen Befunde angeben."></textarea>
-                    <label for="kuerzel">Erste drei Buchstaben Ihres Nachnamens</label><input id="kuerzel" class="form-control mb-2" maxlength="3" autocomplete="off">
+                    
+<fieldset class="mb-2">
+  <legend style="font-size:1rem;font-weight:600">Anrede (optional)</legend>
+  <div style="display:flex;flex-wrap:wrap;gap:.7rem">
+    <label><input type="radio" name="anrede" value="Herr"> Herr</label>
+    <label><input type="radio" name="anrede" value="Frau"> Frau</label>
+    <label><input type="radio" name="anrede" value="Ohne Anrede"> Ohne Anrede</label>
+  </div>
+</fieldset>
+
+<div class="row">
+  <div class="col-sm-6">
+    <label for="vorname-kuerzel">Erste drei Buchstaben Ihres Vornamens (optional)</label>
+    <input id="vorname-kuerzel" name="vorname_kuerzel" class="form-control mb-2" maxlength="3" autocomplete="off">
+  </div>
+  <div class="col-sm-6">
+    <label for="kuerzel">Erste drei Buchstaben Ihres Nachnamens</label>
+    <input id="kuerzel" class="form-control mb-2" maxlength="3" autocomplete="off">
+  </div>
+</div>
+
                     <label for="anfrage-email">E-Mail-Adresse</label><input id="anfrage-email" type="email" class="form-control mb-2" autocomplete="email">
                     <button type="button" class="btn btn-success btn-block" disabled>Interesse anmelden</button>
                     </fieldset>
