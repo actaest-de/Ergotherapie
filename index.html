@@ -173,21 +173,21 @@ a.praxis-contact svg {flex-shrink:0;color:#fff;}
                 <div style="background:#fff;color:#26352b;border-radius:12px;padding:1.25rem;max-width:560px;margin:auto">
                   <h2 style="color:#006600;font-size:1.55rem;margin-bottom:.4rem">Freie Termine zum Praxisstart</h2>
                   <p style="font-size:.95rem">Jetzt unverbindlich Interesse anmelden.</p>
-                  <form id="termininteresse" aria-describedby="termin-hinweis" autocomplete="off">
+                  <form id="termininteresse" action="https://zhdgwbtbwbmqxkrhbyqq.supabase.co/functions/v1/contact-inbox" method="post" aria-describedby="termin-hinweis" autocomplete="off">
                     <fieldset>
                     <div style="display:flex;align-items:baseline;gap:.65rem;flex-wrap:wrap;margin-bottom:.35rem"><legend style="font-size:1rem;font-weight:600;margin:0">Passende Wochentage</legend><small style="font-size:.78rem">Mehrfachauswahl möglich</small></div>
-                    <div style="display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:.45rem"><label><input type="checkbox" name="tage" value="Mo"> Mo</label><label><input type="checkbox" name="tage" value="Di"> Di</label><label><input type="checkbox" name="tage" value="Mi"> Mi</label><label><input type="checkbox" name="tage" value="Do"> Do</label><label><input type="checkbox" name="tage" value="Fr"> Fr</label></div>
-                    <fieldset><legend style="font-size:1rem;font-weight:600">Passende Uhrzeiten</legend><div style="display:flex;flex-wrap:wrap;gap:.5rem 1rem;margin-bottom:.45rem"><label><input type="checkbox" name="zeiten" value="08:30–12:00"> 08:30–12:00</label><label><input type="checkbox" name="zeiten" value="12:00–14:00"> 12:00–14:00</label><label><input type="checkbox" name="zeiten" value="15:00–17:00"> 15:00–17:00</label></div></fieldset>
-                    <fieldset><legend style="font-size:1rem;font-weight:600">Verordnung vorhanden?</legend><label class="mr-3"><input type="radio" name="verordnung" value="Ja"> Ja</label><label><input type="radio" name="verordnung" value="Nein"> Nein</label></fieldset>
-                    <label for="anliegen">Ihr Anliegen (kurz)</label><textarea id="anliegen" class="form-control mb-2" rows="2" maxlength="500" placeholder="Bitte keine ausführlichen medizinischen Befunde angeben." required></textarea>
+                    <div style="display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:.45rem"><label><input type="checkbox" name="preferred_days" value="Mo"> Mo</label><label><input type="checkbox" name="tage" value="Di"> Di</label><label><input type="checkbox" name="tage" value="Mi"> Mi</label><label><input type="checkbox" name="tage" value="Do"> Do</label><label><input type="checkbox" name="tage" value="Fr"> Fr</label></div>
+                    <fieldset><legend style="font-size:1rem;font-weight:600">Passende Uhrzeiten</legend><div style="display:flex;flex-wrap:wrap;gap:.5rem 1rem;margin-bottom:.45rem"><label><input type="checkbox" name="preferred_time_blocks" value="08:30–12:00"> 08:30–12:00</label><label><input type="checkbox" name="preferred_time_blocks" value="12:00–14:00"> 12:00–14:00</label><label><input type="checkbox" name="preferred_time_blocks" value="15:00–17:00"> 15:00–17:00</label></div></fieldset>
+                    <fieldset><legend style="font-size:1rem;font-weight:600">Verordnung vorhanden?</legend><label class="mr-3"><input type="radio" name="prescription_status" value="Ja"> Ja</label><label><input type="radio" name="verordnung" value="Nein"> Nein</label></fieldset>
+                    <label for="anliegen">Ihr Anliegen (kurz)</label><textarea id="anliegen" name="concern" class="form-control mb-2" rows="2" maxlength="500" placeholder="Bitte keine ausführlichen medizinischen Befunde angeben." required></textarea>
                     <fieldset class="mb-2"><legend style="font-size:1rem;font-weight:600">Anrede</legend><div style="display:flex;flex-wrap:wrap;gap:.7rem"><label><input type="radio" name="anrede" value="Herr"> Herr</label><label><input type="radio" name="anrede" value="Frau"> Frau</label><label><input type="radio" name="anrede" value="Ohne Anrede"> Ohne Anrede</label></div></fieldset>
                     <div class="row">
-                      <div class="col-sm-6"><input id="vorname-kuerzel" name="vorname_kuerzel" class="form-control mb-2" maxlength="3" autocomplete="off" pattern="[A-Za-zÄÖÜäöüß]{1,3}" placeholder="Drei Buchstaben" aria-label="Erste drei Buchstaben des Vornamens" required></div>
-                      <div class="col-sm-6"><input id="kuerzel" class="form-control mb-2" maxlength="3" autocomplete="off" pattern="[A-Za-zÄÖÜäöüß]{1,3}" placeholder="Drei Buchstaben" aria-label="Erste drei Buchstaben des Nachnamens" required></div>
+                      <div class="col-sm-6"><input id="vorname-kuerzel" name="first_name_initials" class="form-control mb-2" maxlength="3" autocomplete="off" pattern="[A-Za-zÄÖÜäöüß]{1,3}" placeholder="Drei Buchstaben" aria-label="Erste drei Buchstaben des Vornamens" required></div>
+                      <div class="col-sm-6"><input id="kuerzel" name="surname_initials" class="form-control mb-2" maxlength="3" autocomplete="off" pattern="[A-Za-zÄÖÜäöüß]{1,3}" placeholder="Drei Buchstaben" aria-label="Erste drei Buchstaben des Nachnamens" required></div>
                     </div>
-                    <label for="anfrage-email">E-Mail-Adresse</label><input id="anfrage-email" type="email" class="form-control mb-2" autocomplete="email" required>
-                    <label for="anfrage-telefon">Telefonnummer</label><input id="anfrage-telefon" type="tel" class="form-control mb-2" autocomplete="tel" maxlength="30" placeholder="z. B. 0221 1234567">
-                    <label style="display:flex;gap:.5rem;align-items:flex-start;font-size:.85rem;margin-top:.5rem"><input id="privacy-consent" type="checkbox" required> <span>Ich habe die <a href="datenschutz.html" target="_blank" rel="noopener">Datenschutzerklärung</a> gelesen und stimme der Verarbeitung meiner Angaben zur Kontaktaufnahme zu.</span></label>
+                    <label for="anfrage-email">E-Mail-Adresse</label><input id="anfrage-email" name="email" type="email" class="form-control mb-2" autocomplete="email" required>
+                    <label for="anfrage-telefon">Telefonnummer</label><input id="anfrage-telefon" name="phone" type="tel" class="form-control mb-2" autocomplete="tel" maxlength="30" placeholder="z. B. 0221 1234567">
+                    <label style="display:flex;gap:.5rem;align-items:flex-start;font-size:.85rem;margin-top:.5rem"><input id="privacy-consent" name="privacy_consent" type="checkbox" required> <span>Ich habe die <a href="datenschutz.html" target="_blank" rel="noopener">Datenschutzerklärung</a> gelesen und stimme der Verarbeitung meiner Angaben zur Kontaktaufnahme zu.</span></label>
                     <p style="font-size:.85rem;margin-bottom:0">Ihre Angaben werden ausschließlich zur Kontaktaufnahme und zur Prüfung der Terminmöglichkeiten verwendet.</p>
                     <button id="termin-submit" type="submit" class="btn btn-success btn-block">Interesse anmelden</button>
                     </fieldset>
@@ -248,46 +248,7 @@ a.praxis-contact svg {flex-shrink:0;color:#fff;}
 <script src="js/main.min.js"></script>
 <script src="js/analytics-consent.js"></script>
 
-<script>
-(() => {
-  const form = document.getElementById('termininteresse');
-  const status = document.getElementById('termin-status');
-  if (!form) return;
-  form.addEventListener('submit', async (event) => {
-    event.preventDefault();
-    status.textContent = 'Wird übermittelt …';
-    const email = document.getElementById('anfrage-email').value.trim();
-    const selectedSalutation = form.querySelector('input[name="anrede"]:checked')?.value || 'Ohne Anrede';
-    if (!document.getElementById('privacy-consent').checked) { status.textContent = 'Bitte stimmen Sie der Datenschutzerklärung zu.'; return; }
-    const prescription = form.querySelector('input[name="verordnung"]:checked')?.value;
-    const payload = {
-      salutation: selectedSalutation,
-      first_name_initials: document.getElementById('vorname-kuerzel').value.trim(),
-      surname_initials: document.getElementById('kuerzel').value.trim(),
-      preferred_days: [...form.querySelectorAll('input[name="tage"]:checked')].map((el) => el.value),
-      preferred_time_blocks: [...form.querySelectorAll('input[name="zeiten"]:checked')].map((el) => el.value),
-      prescription_status: prescription === 'Ja' ? 'vorhanden' : prescription === 'Nein' ? 'nicht_vorhanden' : 'unklar',
-      concern: document.getElementById('anliegen').value.trim(),
-      email,
-      phone: document.getElementById('anfrage-telefon').value.trim(),
-      privacy_consent: document.getElementById('privacy-consent').checked
-    };
-    try {
-      const response = await fetch('https://zhdgwbtbwbmqxkrhbyqq.supabase.co/functions/v1/contact-inbox', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(payload)
-      });
-      const result = await response.json();
-      if (!response.ok) throw new Error(result.error || 'Übermittlung fehlgeschlagen');
-      status.textContent = 'Vielen Dank. Ihre Angaben wurden erfolgreich übermittelt. Wir melden uns so bald wie möglich bei Ihnen.';
-      form.reset();
-    } catch (error) {
-      status.textContent = 'Die Übermittlung ist leider fehlgeschlagen. Bitte versuchen Sie es später erneut oder schreiben Sie uns direkt eine E-Mail.';
-    }
-  });
-})();
-</script>
+
 
 </body>
 
