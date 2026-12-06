@@ -175,40 +175,24 @@ a.praxis-contact svg {flex-shrink:0;color:#fff;}
                   <p style="font-size:.95rem">Jetzt unverbindlich Interesse anmelden.</p>
                   <form id="termininteresse" aria-describedby="termin-hinweis" autocomplete="off">
                     <fieldset>
-                    <p style="font-size:.85rem;line-height:1.4;margin-bottom:.65rem">Mehrfachauswahl möglich. Bitte wählen Sie alle Tage und Uhrzeiten aus, die für Sie infrage kommen.</p>
-                    <legend style="font-size:1rem;font-weight:600">Passende Wochentage</legend>
+                    <div style="display:flex;align-items:baseline;gap:.65rem;flex-wrap:wrap;margin-bottom:.35rem"><legend style="font-size:1rem;font-weight:600;margin:0">Passende Wochentage</legend><small style="font-size:.78rem">Mehrfachauswahl möglich</small></div>
                     <div style="display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:.45rem"><label><input type="checkbox" name="tage" value="Mo"> Mo</label><label><input type="checkbox" name="tage" value="Di"> Di</label><label><input type="checkbox" name="tage" value="Mi"> Mi</label><label><input type="checkbox" name="tage" value="Do"> Do</label><label><input type="checkbox" name="tage" value="Fr"> Fr</label></div>
                     <fieldset><legend style="font-size:1rem;font-weight:600">Passende Uhrzeiten</legend><div style="display:flex;flex-wrap:wrap;gap:.5rem 1rem;margin-bottom:.45rem"><label><input type="checkbox" name="zeiten" value="08:30–12:00"> 08:30–12:00</label><label><input type="checkbox" name="zeiten" value="12:00–14:00"> 12:00–14:00</label><label><input type="checkbox" name="zeiten" value="15:00–17:00"> 15:00–17:00</label></div></fieldset>
                     <fieldset><legend style="font-size:1rem;font-weight:600">Verordnung vorhanden?</legend><label class="mr-3"><input type="radio" name="verordnung" value="Ja"> Ja</label><label><input type="radio" name="verordnung" value="Nein"> Nein</label></fieldset>
-                    <label for="anliegen">Ihr Anliegen (kurz)</label><textarea id="anliegen" class="form-control mb-2" rows="2" maxlength="500" placeholder="Bitte keine ausführlichen medizinischen Befunde angeben."></textarea>
-                    
-<fieldset class="mb-2">
-  <legend style="font-size:1rem;font-weight:600">Anrede (optional)</legend>
-  <div style="display:flex;flex-wrap:wrap;gap:.7rem">
-    <label><input type="radio" name="anrede" value="Herr"> Herr</label>
-    <label><input type="radio" name="anrede" value="Frau"> Frau</label>
-    <label><input type="radio" name="anrede" value="Ohne Anrede"> Ohne Anrede</label>
-  </div>
-</fieldset>
-
-<div class="row">
-  <div class="col-sm-6">
-    <label for="vorname-kuerzel">Erste drei Buchstaben Ihres Vornamens (optional)</label>
-    <input id="vorname-kuerzel" name="vorname_kuerzel" class="form-control mb-2" maxlength="3" autocomplete="off" pattern="[A-Za-zÄÖÜäöüß]{1,3}" required>
-  </div>
-  <div class="col-sm-6">
-    <label for="kuerzel">Erste drei Buchstaben Ihres Nachnamens</label>
-    <input id="kuerzel" class="form-control mb-2" maxlength="3" autocomplete="off" pattern="[A-Za-zÄÖÜäöüß]{1,3}" required>
-  </div>
-</div>
-
+                    <label for="anliegen">Ihr Anliegen (kurz)</label><textarea id="anliegen" class="form-control mb-2" rows="2" maxlength="500" placeholder="Bitte keine ausführlichen medizinischen Befunde angeben." required></textarea>
+                    <fieldset class="mb-2"><legend style="font-size:1rem;font-weight:600">Anrede</legend><div style="display:flex;flex-wrap:wrap;gap:.7rem"><label><input type="radio" name="anrede" value="Herr"> Herr</label><label><input type="radio" name="anrede" value="Frau"> Frau</label><label><input type="radio" name="anrede" value="Ohne Anrede"> Ohne Anrede</label></div></fieldset>
+                    <div class="row">
+                      <div class="col-sm-6"><input id="vorname-kuerzel" name="vorname_kuerzel" class="form-control mb-2" maxlength="3" autocomplete="off" pattern="[A-Za-zÄÖÜäöüß]{1,3}" placeholder="Drei Buchstaben" aria-label="Erste drei Buchstaben des Vornamens" required></div>
+                      <div class="col-sm-6"><input id="kuerzel" class="form-control mb-2" maxlength="3" autocomplete="off" pattern="[A-Za-zÄÖÜäöüß]{1,3}" placeholder="Drei Buchstaben" aria-label="Erste drei Buchstaben des Nachnamens" required></div>
+                    </div>
                     <label for="anfrage-email">E-Mail-Adresse</label><input id="anfrage-email" type="email" class="form-control mb-2" autocomplete="email" required>
-                    <label for="anfrage-telefon">Telefonnummer</label><input id="anfrage-telefon" type="tel" class="form-control mb-2" autocomplete="tel" maxlength="30" placeholder="z. B. 0221 1234567" required><label style="display:flex;gap:.5rem;align-items:flex-start;font-size:.85rem;margin-top:.5rem"><input id="privacy-consent" type="checkbox" required> <span>Ich habe die <a href="datenschutz.html" target="_blank" rel="noopener">Datenschutzerklärung</a> gelesen und stimme der Verarbeitung meiner Angaben zur Kontaktaufnahme zu.</span></label><p style="font-size:.85rem;margin-bottom:0">Ihre Angaben werden ausschließlich zur Kontaktaufnahme und zur Prüfung der Terminmöglichkeiten verwendet.</p>
+                    <label for="anfrage-telefon">Telefonnummer</label><input id="anfrage-telefon" type="tel" class="form-control mb-2" autocomplete="tel" maxlength="30" placeholder="z. B. 0221 1234567">
+                    <label style="display:flex;gap:.5rem;align-items:flex-start;font-size:.85rem;margin-top:.5rem"><input id="privacy-consent" type="checkbox" required> <span>Ich habe die <a href="datenschutz.html" target="_blank" rel="noopener">Datenschutzerklärung</a> gelesen und stimme der Verarbeitung meiner Angaben zur Kontaktaufnahme zu.</span></label>
+                    <p style="font-size:.85rem;margin-bottom:0">Ihre Angaben werden ausschließlich zur Kontaktaufnahme und zur Prüfung der Terminmöglichkeiten verwendet.</p>
                     <button id="termin-submit" type="submit" class="btn btn-success btn-block">Interesse anmelden</button>
                     </fieldset>
                     <p id="termin-hinweis" style="font-size:.85rem;margin-top:.7rem">Ihre Anfrage stellt keine verbindliche Terminvereinbarung dar.</p>
-                    <label for="anfrage-telefon">Telefonnummer (optional)</label><input id="anfrage-telefon" type="tel" class="form-control mb-2" autocomplete="tel" maxlength="30" placeholder="z. B. 0221 1234567"><label style="display:flex;gap:.5rem;align-items:flex-start;font-size:.85rem;margin-top:.5rem"><input id="privacy-consent" type="checkbox" required> <span>Ich habe die <a href="datenschutz.html" target="_blank" rel="noopener">Datenschutzerklärung</a> gelesen und stimme der Verarbeitung meiner Angaben zur Kontaktaufnahme zu.</span></label>
-                    <p style="font-size:.85rem;margin-bottom:0">Ihre Angaben werden ausschließlich zur Kontaktaufnahme und zur Prüfung der Terminmöglichkeiten verwendet.</p><p id="termin-status" role="status" aria-live="polite" style="font-size:.85rem;margin-top:.7rem;margin-bottom:0"></p>
+                    <p id="termin-status" role="status" aria-live="polite" style="font-size:.85rem;margin-top:.7rem;margin-bottom:0"></p>
                   </form>
                 </div>
         </div>
