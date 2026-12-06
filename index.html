@@ -203,6 +203,7 @@ a.praxis-contact svg {flex-shrink:0;color:#fff;}
 </div>
 
                     <label for="anfrage-email">E-Mail-Adresse</label><input id="anfrage-email" type="email" class="form-control mb-2" autocomplete="email" required>
+                    <label for="anfrage-telefon">Telefonnummer (optional)</label><input id="anfrage-telefon" type="tel" class="form-control mb-2" autocomplete="tel" maxlength="30" placeholder="z. B. 0221 1234567"><label style="display:flex;gap:.5rem;align-items:flex-start;font-size:.85rem;margin-top:.5rem"><input id="privacy-consent" type="checkbox" required> <span>Ich habe die <a href="datenschutz.html" target="_blank" rel="noopener">Datenschutzerklärung</a> gelesen und stimme der Verarbeitung meiner Angaben zur Kontaktaufnahme zu.</span></label><p style="font-size:.85rem;margin-bottom:0">Ihre Angaben werden ausschließlich zur Kontaktaufnahme und zur Prüfung der Terminmöglichkeiten verwendet.</p>
                     <button id="termin-submit" type="submit" class="btn btn-success btn-block">Interesse anmelden</button>
                     </fieldset>
                     <p id="termin-hinweis" style="font-size:.85rem;margin-top:.7rem">Ihre Anfrage stellt keine verbindliche Terminvereinbarung dar.</p>
@@ -269,13 +270,12 @@ a.praxis-contact svg {flex-shrink:0;color:#fff;}
   if (!form) return;
   form.addEventListener('submit', async (event) => {
     event.preventDefault();
-    status.textContent = 'Wird im Testmodus übermittelt …';
+    status.textContent = 'Wird übermittelt …';
     const email = document.getElementById('anfrage-email').value.trim();
     const selectedSalutation = form.querySelector('input[name="anrede"]:checked')?.value || 'Ohne Anrede';
     if (!document.getElementById('privacy-consent').checked) { status.textContent = 'Bitte stimmen Sie der Datenschutzerklärung zu.'; return; }
     const prescription = form.querySelector('input[name="verordnung"]:checked')?.value;
     const payload = {
-      test_record: true,
       salutation: selectedSalutation,
       first_name_initials: document.getElementById('vorname-kuerzel').value.trim(),
       surname_initials: document.getElementById('kuerzel').value.trim(),
