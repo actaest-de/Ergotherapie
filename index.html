@@ -172,7 +172,7 @@ a.praxis-contact svg {flex-shrink:0;color:#fff;}
               <div class="col-lg-6 mb-4 text-left" style="align-self:flex-start;margin-top:0;padding-top:0">
                 <div style="background:#fff;color:#26352b;border-radius:12px;padding:1.25rem;max-width:560px;margin:auto">
                   <h2 style="color:#006600;font-size:1.55rem;margin-bottom:.4rem">Freie Termine zum Praxisstart</h2>
-                  <p style="font-size:.95rem">Jetzt unverbindlich Interesse anmelden.</p>
+                  <p style="font-size:.95rem">Jetzt Interesse anmelden</p>
                   <form id="termininteresse" action="https://zhdgwbtbwbmqxkrhbyqq.supabase.co/functions/v1/contact-inbox" method="post" aria-describedby="termin-hinweis" autocomplete="off">
                     <fieldset>
                     <div style="display:flex;align-items:baseline;gap:.65rem;flex-wrap:wrap;margin-bottom:.35rem"><legend style="font-size:1rem;font-weight:600;margin:0">Passende Wochentage</legend><small style="font-size:.78rem">Mehrfachauswahl möglich</small></div>
@@ -182,8 +182,8 @@ a.praxis-contact svg {flex-shrink:0;color:#fff;}
                     <label for="anliegen">Ihr Anliegen (kurz)</label><textarea id="anliegen" name="concern" class="form-control mb-2" rows="2" maxlength="500" placeholder="Bitte keine ausführlichen medizinischen Befunde angeben." required></textarea>
                     <fieldset class="mb-2"><legend style="font-size:1rem;font-weight:600">Anrede</legend><div style="display:flex;flex-wrap:wrap;gap:.7rem"><label><input type="radio" name="salutation" value="Herr"> Herr</label><label><input type="radio" name="salutation" value="Frau"> Frau</label><label><input type="radio" name="salutation" value="Ohne Anrede"> Ohne Anrede</label></div></fieldset>
                     <div class="row">
-                      <div class="col-sm-6"><input id="vorname-kuerzel" name="first_name_initials" class="form-control mb-2" autocomplete="off" placeholder="Drei Buchstaben" aria-label="Erste drei Buchstaben des Vornamens" required></div>
-                      <div class="col-sm-6"><input id="kuerzel" name="surname_initials" class="form-control mb-2" autocomplete="off" placeholder="Drei Buchstaben" aria-label="Erste drei Buchstaben des Nachnamens" required></div>
+                      <div class="col-sm-6"><input id="vorname-kuerzel" name="first_name_initials" class="form-control mb-2" autocomplete="off" placeholder="Erste drei Buchstaben des Vornamens" aria-label="Erste drei Buchstaben des Vornamens" required></div>
+                      <div class="col-sm-6"><input id="kuerzel" name="surname_initials" class="form-control mb-2" autocomplete="off" placeholder="Erste drei Buchstaben des Nachnamens" aria-label="Erste drei Buchstaben des Nachnamens" required></div>
                     </div>
                     <label for="anfrage-email">E-Mail-Adresse</label><input id="anfrage-email" name="email" type="email" class="form-control mb-2" autocomplete="email" required>
                     <label for="anfrage-telefon">Telefonnummer</label><input id="anfrage-telefon" name="phone" type="tel" class="form-control mb-2" autocomplete="tel" maxlength="30" placeholder="z. B. 0221 1234567">
