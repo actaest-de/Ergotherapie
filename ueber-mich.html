@@ -16,7 +16,7 @@
 
   <meta property="og:image" content="https://www.ergotherapieinkoeln.de/img/antonios.png"/>
 
-  <link rel="stylesheet" href="css/style.css?v=20261128-03">
+  <link rel="stylesheet" href="css/style.css?v=20261211-01">
   <link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48 64x64 96x96 128x128 256x256" href="/favicon.ico">
   <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
   <link rel="icon" type="image/svg+xml" sizes="any" href="/favicon.svg">
@@ -85,20 +85,7 @@ a.praxis-contact svg {flex-shrink:0;color:#fff;}
  #top.cover-2 .praxis-header-grid {max-width:820px;transform:translateX(32px);}
 }
 </style>
-<style>
-.schwerpunkt-nav{position:relative}
-.geschichten-nav{display:flex;align-items:stretch}
-.geschichten-link{white-space:nowrap}
-.schwerpunkt-menu{position:relative;display:flex;align-items:stretch}
-.schwerpunkt-menu summary{cursor:pointer;list-style:none;color:#01354A!important;display:flex;align-items:center;padding-left:.2rem!important;padding-right:.55rem!important}
-.schwerpunkt-menu summary::-webkit-details-marker{display:none}
-.schwerpunkt-links{list-style:none;padding:8px;margin:0;background:#fff;border:1px solid #01354A;min-width:330px;z-index:1000}
-.schwerpunkt-links a{display:block;padding:8px;color:#01354A!important;white-space:normal}
-.schwerpunkt-links a:hover,.schwerpunkt-links a:focus-visible{background:#eee}
-.geschichten-link:focus-visible,.schwerpunkt-menu summary:focus-visible{outline:2px solid #01354A;outline-offset:2px}
-@media(min-width:992px){.schwerpunkt-links{position:absolute;top:100%;right:0}}
-@media(max-width:991px){.geschichten-nav{flex-wrap:wrap}.schwerpunkt-links{position:static;min-width:min(330px,calc(100vw - 64px))}}
-</style>
+
 </head>
 <body>
 <div role="status" style="background:#006600;color:#fff;text-align:center;padding:10px 16px;font-size:1rem;font-weight:600">Unsere Praxis eröffnet demnächst. Eine Terminvereinbarung ist derzeit noch nicht möglich.</div>
@@ -115,18 +102,15 @@ a.praxis-contact svg {flex-shrink:0;color:#fff;}
             <a class="nav-link" href="index.html">Startseite</a>
           </li>
           <li class="nav-item schwerpunkt-nav">
-            <div class="geschichten-nav">
-              <a class="nav-link geschichten-link" href="ergotherapie.html">Geschichten aus der Ergo</a>
-              <details class="schwerpunkt-menu">
-                <summary class="nav-link" aria-label="Unterseiten von Geschichten aus der Ergo"><span aria-hidden="true">▾</span></summary>
-                <ul class="schwerpunkt-links">
-                  <li><a href="psychische-gesundheit.html">Psychische Gesundheit</a></li>
-                  <li><a href="kinder.html">Für Kinder</a></li>
-                  <li><a href="motorisch-funktionell.html">Motorisch-funktionelle und neurologische Ergotherapie</a></li>
-                  <li><a href="arbeitstherapie.html">Arbeitstherapie</a></li>
-                </ul>
-              </details>
-            </div>
+            <details class="schwerpunkt-menu">
+              <summary class="nav-link">Geschichten aus der Ergo <span class="dropdown-arrow" aria-hidden="true">▾</span></summary>
+              <ul class="schwerpunkt-links">
+                <li><a href="psychische-gesundheit.html">Psychische Gesundheit</a></li>
+                <li><a href="kinder.html">Für Kinder</a></li>
+                <li><a href="koerperlicher-bereich.html">Körperlicher Bereich</a></li>
+                <li><a href="arbeitstherapie.html">Arbeitstherapie</a></li>
+              </ul>
+            </details>
           </li>
          
           <li class="nav-item">
@@ -226,7 +210,6 @@ a.praxis-contact svg {flex-shrink:0;color:#fff;}
 <p>Ich würde mir wünschen, dass ein Mensch nach seiner ersten Behandlung bei Acta Est Ergotherapie nach Hause geht und denkt:</p>
 <p>„Okay, irgendwie ungewöhnlich. Aber dieser Mensch hat mich trotz seiner zehn Grammatikfehler verstanden. Ich habe das Gefühl, dass ich ihm vertrauen kann. Und irgendwie ist er mir vertraut.“</p>
 <p>Das würde mich freuen.</p></details></div></section>
-
 
 </main>
 <footer class="footer-5">
