@@ -7698,7 +7698,31 @@ section[aria-label="Datenschutzeinstellungen"] a[href="datenschutz.html"] { text
 /* Unified Acta Est navigation interaction */
 .cover-2 .navbar.navbar-custom .navbar-nav .nav-link{border-bottom:2px solid transparent!important;color:#01354A!important;background-image:linear-gradient(#006600,#006600)!important;background-repeat:no-repeat!important;background-position:center bottom!important;background-origin:border-box!important;background-size:100% 1px!important;transition:background-size 150ms ease!important}
 .cover-2 .navbar.navbar-custom .navbar-nav .nav-link:hover,.cover-2 .navbar.navbar-custom .navbar-nav .nav-link:focus-visible{border-bottom:2px solid transparent!important;color:#01354A!important;background-size:100% 2px!important}
+@font-face {
+  font-family: Caveat;
+  src: url('../fonts/Caveat.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
 
+@font-face {
+  font-family: Caveat;
+  src: url('../fonts/caveat-latin-ext-400-normal.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+
+@font-face {
+  font-family: Caveat;
+  src: url('../fonts/caveat-latin-400-normal.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
 /* Narrative restructuring preview – 11.12.26 */
 .schwerpunkt-nav{position:relative}
 .schwerpunkt-menu{position:relative}
@@ -7730,11 +7754,14 @@ p.story-conclusion {
   max-width: 900px;
   margin: 3rem auto 0;
   padding: 2rem 1rem 0;
-  color: #702F40;
-  font-family: "Caveat", cursive;
-  font-size: clamp(1.45rem, 2.4vw, 2rem);
-  font-weight: 400;
-  line-height: 1.35;
+  color: #702F40 !important;
+  font-family: Caveat, cursive !important;
+  font-size: 28px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  letter-spacing: .75px !important;
+  line-height: 1.2 !important;
+  transform: skewX(7deg);
   text-align: center !important;
   text-align-last: center;
 }
