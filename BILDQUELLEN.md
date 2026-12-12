@@ -1,6 +1,6 @@
 # Bildquellen und Platzhalter
 
-Stand: 11.12.26
+Stand: 12.12.26
 
 Lizenzprüfung: https://www.pexels.com/de-de/lizenz/ – Pexels erlaubt die kostenlose Nutzung auf Websites; eine Namensnennung ist nicht erforderlich. Die vorhandenen Credits werden dennoch beibehalten.
 
@@ -14,6 +14,23 @@ Lizenzprüfung: https://www.pexels.com/de-de/lizenz/ – Pexels erlaubt die kost
 
 Die vorhandenen Pexels-Quellenangaben bleiben direkt an den Bildern erhalten.
 
-## Neue Layout-Platzhalter
+## Vom Website-Inhaber bereitgestellte Story-Bilder
 
-Die Dateien img/platzhalter-*.svg wurden lokal als neutrale, rein grafische Layout-Platzhalter erstellt. Sie zeigen keine Patienten und benötigen keine externe Lizenz oder Namensnennung. Sie müssen zusammen mit den Lorem-Ipsum-Texten vor einer Veröffentlichung des Branches ersetzt werden.
+Die folgenden WebP-Dateien wurden vom Website-Inhaber im Repository bereitgestellt und den freigegebenen Geschichten zugeordnet. Die Bildunterschriften beschreiben ihre illustrative Funktion; sie enthalten keine unbestätigten Urheber- oder Pexels-Zuschreibungen.
+
+- `psychische-gesundheit.html#depression`: `img/ergotherapie-depression-tagesstruktur-koeln.webp`.
+- `psychische-gesundheit.html#angststoerung`: `img/ergotherapie-angststoerung-alltagstraining-sudermanplatz-koeln.webp`.
+- `psychische-gesundheit.html#long-covid`: `img/ergotherapie-long-covid-pacing-energiemanagement-koeln.webp`.
+- `koerperlicher-bereich.html#rhizarthrose`: `img/handtherapie-rhizarthrose-gelenkschutz-koeln.webp`.
+- `koerperlicher-bereich.html#parkinson`: `img/neurologische-ergotherapie-parkinson-feinmotorik-koeln.webp`.
+- `koerperlicher-bereich.html#multiple-sklerose`: `img/neurologische-ergotherapie-ms-sensibilitaetstraining-koeln.webp`.
+- `arbeitstherapie.html#wiedereingliederung`: `img/arbeitstherapie-wiedereingliederung-burnout-koeln.webp`.
+- `arbeitstherapie.html#neuorientierung`: `img/arbeitstherapie-berufliche-neuorientierung-koeln.webp`.
+- `kinder.html#grafomotorik`: `img/kinderergotherapie-grafomotorik-stifthaltung-koeln.webp`.
+- `kinder.html#sensorische-integration`: `img/kinderergotherapie-sensorische-integration-koeln.webp`.
+
+Die Startseite verwendet für den Arbeitstherapie-Teaser dieselbe Abbildung und Bildunterschrift wie die Geschichte zur Wiedereingliederung. Die übrigen drei Teaser behalten ihre passenden bestehenden Pexels-Bilder und Credits.
+
+## Nicht mehr verwendete Story-Platzhalter
+
+Die Dateien `img/platzhalter-*.svg` bleiben im Repository erhalten, werden aber in den 15 Geschichten und den vier Startseiten-Teasern nicht mehr verwendet. Der allgemeine Bild-Fallback `img/therapie-platzhalter.svg` bleibt unverändert.
