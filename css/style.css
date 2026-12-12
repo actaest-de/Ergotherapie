@@ -7733,7 +7733,7 @@ section[aria-label="Datenschutzeinstellungen"] a[href="datenschutz.html"] { text
   color: #702F40;
   font-family: "Caveat", cursive;
   font-size: clamp(1.45rem, 2.4vw, 2rem);
-  font-weight: 600;
+  font-weight: 400;
   line-height: 1.35;
   text-align: center !important;
   text-align-last: center;
