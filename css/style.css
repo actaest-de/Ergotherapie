@@ -7761,7 +7761,6 @@ p.story-conclusion {
   font-style: normal !important;
   letter-spacing: .75px !important;
   line-height: 1.2 !important;
-  transform: skewX(7deg);
   text-align: center !important;
   text-align-last: center;
 }
