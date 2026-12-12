@@ -7726,7 +7726,7 @@ section[aria-label="Datenschutzeinstellungen"] a[href="datenschutz.html"] { text
 .story-content h2,.story-content h3{margin-top:0;color:#01354A}
 .story-label,.story-meta{font-size:.88rem!important;font-weight:700;color:#006600;letter-spacing:.025em;text-align:left!important}
 .story-link a{font-weight:700}
-.editorial-content p.story-conclusion {
+p.story-conclusion {
   max-width: 900px;
   margin: 3rem auto 0;
   padding: 2rem 1rem 0;
