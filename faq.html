@@ -143,7 +143,151 @@ a.praxis-contact svg {flex-shrink:0;color:#fff;}
   <p>Bitte bringen Sie diesen Nachweis zu Ihrem Behandlungstermin mit.</p>
 </details>
 </section><section><h2>Ablauf der Ergotherapie</h2><details><summary>Was passiert beim ersten Termin?</summary><p>Wir besprechen Ihre Anliegen, Schwierigkeiten im Alltag und persönlichen Ziele. Darauf aufbauend planen wir die Behandlung.</p></details><details><summary>Was muss ich zum ersten Termin mitbringen?</summary><p>Ihre Verordnung, gegebenenfalls einen Befreiungsnachweis und relevante medizinische Unterlagen, sofern vorhanden.</p></details><details><summary>Wie lange dauert eine Behandlungseinheit?</summary><p>Je nach verordneter Maßnahme dauert die Behandlung in der Regel 30 bis 60 Minuten.</p></details><details><summary>Wie lange dauert die gesamte Therapie?</summary><p>Die Dauer richtet sich nach Ihren individuellen Zielen, dem Behandlungsverlauf und der Verordnung.</p></details></section><section><h2>Termine und Organisation</h2><details><summary>Kann ich auch ohne Verordnung einen Termin anfragen?</summary><p>Eine unverbindliche Terminanfrage ist auch vor Ausstellung einer Verordnung möglich. Die Voraussetzungen für die anschließende Behandlung werden individuell geklärt.</p></details><details><summary>Was passiert, wenn ich einen Termin absagen muss?</summary><p>Bitte sagen Sie Ihren Termin spätestens 24 Stunden vorher ab. Im Krankheitsfall bitten wir bei einer kurzfristigen Absage um ein ärztliches Attest. Andernfalls können Ausfallgebühren anfallen, deren Höhe sich nach der jeweiligen Behandlungsart richtet.</p></details><details><summary>Ist die Praxis barrierefrei erreichbar?</summary><p>Ja, unsere Praxis ist barrierefrei erreichbar.</p></details></section><div class="divider"></div><p class="text-center"><a class="praxis-contact btn" href="index.html#contact"><svg class="praxis-action-icon" aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Kontakt</a></p></div></main>
+<style>
+  .faq-sources {
+    margin-top: 2rem;
+    padding: 1.4rem 1.5rem;
+    background: #fcfdfc;
+    border: 1px solid rgba(0, 102, 0, 0.16);
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(1, 53, 74, 0.05);
+  }
 
+  .faq-sources h2 {
+    margin: 0 0 1rem;
+    color: #006600;
+    font-size: 1.3rem;
+    font-weight: 600;
+  }
+
+  .faq-sources-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 1.8rem;
+  }
+
+  .faq-sources-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .faq-sources-list li {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.9fr);
+    gap: 0.75rem;
+    align-items: center;
+    padding: 0.55rem 0;
+    border-bottom: 1px solid rgba(1, 53, 74, 0.09);
+    color: #4b555d;
+    font-size: 0.92rem;
+    line-height: 1.4;
+  }
+
+  .faq-sources-list li:last-child {
+    border-bottom: 0;
+  }
+
+  .faq-sources-list a {
+    color: #01354A;
+    text-align: right;
+    text-decoration: underline;
+    text-decoration-color: rgba(1, 53, 74, 0.3);
+    text-underline-offset: 3px;
+  }
+
+  .faq-sources-list a:hover {
+    color: #006600;
+    text-decoration-color: #006600;
+  }
+
+  .faq-sources-list a:focus-visible {
+    outline: 2px solid #006600;
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  @media (max-width: 767px) {
+    .faq-sources-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .faq-sources {
+      padding: 1.2rem;
+    }
+
+    .faq-sources-list li {
+      grid-template-columns: 1fr;
+      gap: 0.2rem;
+    }
+
+    .faq-sources-list a {
+      text-align: left;
+    }
+  }
+</style>
+
+<section class="faq-sources" aria-labelledby="faq-sources-title">
+  <h2 id="faq-sources-title">Quellen</h2>
+
+  <div class="faq-sources-grid">
+    <ul class="faq-sources-list">
+      <li>
+        <span>Gemeinsamer Bundesausschuss (G-BA)</span>
+        <a href="https://www.g-ba.de/richtlinien/12/">Heilmittel-Richtlinie</a>
+      </li>
+
+      <li>
+        <span>Gemeinsamer Bundesausschuss (G-BA)</span>
+        <a href="https://www.g-ba.de/themen/veranlasste-leistungen/heilmittel/verordnung-heilmittel-vertragsaerzte/">Verordnung von Heilmitteln</a>
+      </li>
+
+      <li>
+        <span>Kassenärztliche Bundesvereinigung</span>
+        <a href="https://www.kbv.de/praxis/verordnungen/heilmittel">Heilmittelverordnung</a>
+      </li>
+
+      <li>
+        <span>Deutscher Verband Ergotherapie</span>
+        <a href="https://www.dve.info/infothek/infos-fuer-aerzte/verordnung-ergotherapeutischer-leistungen">Ergotherapie-Verordnung</a>
+      </li>
+
+      <li>
+        <span>GKV-Spitzenverband</span>
+        <a href="https://www.gkv-spitzenverband.de/media/dokumente/krankenversicherung_1/ambulante_leistungen/heilmittel/vertraege_125abs1/ergotherapie/20260316_Ergotherapie_125_Absatz_1_SGB_V_Vertrag_final.pdf">Vertrag Ergotherapie</a>
+      </li>
+    </ul>
+
+    <ul class="faq-sources-list">
+      <li>
+        <span>GKV-Spitzenverband</span>
+        <a href="https://www.gkv-spitzenverband.de/media/dokumente/krankenversicherung/ambulante-leistungen/heilmittel/vertraege-125abs1/ergotherapie/20260629-vertrag-125-ergotherapie-anlage-2.pdf">Vergütungsvereinbarung</a>
+      </li>
+
+      <li>
+        <span>Bundesgesetzblatt</span>
+        <a href="https://recht.bund.de/bgbl/1/2026/228/VO.html">GKV-Beitragssatzgesetz</a>
+      </li>
+
+      <li>
+        <span>Bundesministerium für Gesundheit</span>
+        <a href="https://www.bundesgesundheitsministerium.de/service/begriffe-von-a-z/b/belastungsgrenze/seite">Belastungsgrenze</a>
+      </li>
+
+      <li>
+        <span>Bundesministerium der Justiz</span>
+        <a href="https://www.gesetze-im-internet.de/sgb_5/__62.html">§ 62 SGB V</a>
+      </li>
+
+      <li>
+        <span>Verbraucherzentrale</span>
+        <a href="https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/aerztinnen-und-kliniken/gebuehr-fuer-verpassten-arzttermin-ist-das-zulaessig-13939">Ausfallhonorar</a>
+      </li>
+    </ul>
+  </div>
+</section>
 <footer class="footer-5">
   <div class="container">
     <div class="row">
