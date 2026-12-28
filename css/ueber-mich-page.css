@@ -1,0 +1,30 @@
+/* Page-specific styles for ueber-mich.html. */
+#about .text-left p { text-align: left; hyphens: auto; -webkit-hyphens: auto; }
+
+#interview{padding:32px 16px!important;min-height:0!important} #interview .container{max-width:850px;padding:0!important} #interview h2{font-size:2rem;text-align:center;margin:0} #interview details{border-bottom:1px solid #ddd;padding:14px 0} #interview summary{cursor:pointer;font-weight:600;line-height:1.5} #interview details p{text-align: left;hyphens:auto;-webkit-hyphens:auto;margin:12px 0 0} #interview .divider{margin:24px auto!important}
+
+.therapist-profile {
+    max-width: 860px;
+    color: #333333;
+    line-height: 1.7;
+  }
+
+  .therapist-profile p {
+    margin: 0 0 1.15rem;
+    text-align: left;
+    text-align-last: left;
+    hyphens: auto;
+    overflow-wrap: break-word;
+  }
+
+  .therapist-profile a {
+    color: #006600;
+    font-weight: 600;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.18em;
+  }
+
+  .therapist-profile a:hover,
+  .therapist-profile a:focus-visible {
+    color: #01354a;
+  }
