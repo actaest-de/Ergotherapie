@@ -7737,7 +7737,7 @@ section[aria-label="Datenschutzeinstellungen"] a[href="datenschutz.html"] { text
 @media(max-width:991.98px){.schwerpunkt-links{position:static;min-width:min(300px,calc(100vw - 64px))}}
 
 .editorial-content p,.story-content p,.story-intro,.therapy-intro,.therapy-description p,.work-program p,.work-distinctions p,#alltagsgeschichten .lead,#about .text-left p,#interview details p,#faq details p,.legal-content p{
-  text-align:justify!important;text-align-last:left;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word;
+  text-align:left!important;text-align-last:auto;hyphens:manual;-webkit-hyphens:manual;overflow-wrap:break-word;
 }
 .story-section-intro{max-width:880px;margin:0 auto 2rem;text-align:center}
 .story-section-intro h2{color:#01354A}
