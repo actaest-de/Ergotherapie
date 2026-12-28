@@ -24,7 +24,7 @@
 <meta property="og:locale" content="de_DE">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"MedicalBusiness","@id":"https://www.ergotherapieinkoeln.de/#organization","name":"Acta Est Ergotherapie","url":"https://www.ergotherapieinkoeln.de/","email":"info@actaest.de","telephone":"+4922349372102","image":"https://www.ergotherapieinkoeln.de/img/antonios.webp","logo":"https://www.ergotherapieinkoeln.de/img/logo.svg","description":"Praxis für Ergotherapie in Köln im Agnesviertel am Ebertplatz","address":{"@type":"PostalAddress","streetAddress":"Sudermanstraße 1","postalCode":"50670","addressLocality":"Köln","addressCountry":"DE"},"areaServed":{"@type":"City","name":"Köln"},"founder":{"@id":"https://www.ergotherapieinkoeln.de/ueber-mich.html#person"}}</script>
 <meta property="og:site_name" content="Acta Est Ergotherapie Köln">
-<link rel="stylesheet" href="css/index-page.css?v=20261228">
+<link rel="stylesheet" href="css/index-page.css?v=20261228-3">
 
 </head>
 <body>
@@ -93,26 +93,61 @@
                   <h2 style="color:#006600;font-size:1.55rem;margin-bottom:.4rem">Freie Termine zum Praxisstart</h2>
                   <p style="font-size:.95rem">Jetzt Interesse anmelden</p>
                   <form id="termininteresse" action="https://zhdgwbtbwbmqxkrhbyqq.supabase.co/functions/v1/contact-inbox" method="post" aria-describedby="termin-hinweis" autocomplete="off">
-                    <fieldset>
-                    <div style="display:flex;align-items:baseline;gap:.65rem;flex-wrap:wrap;margin-bottom:.35rem"><legend style="font-size:1rem;font-weight:600;margin:0">Passende Wochentage</legend><small style="font-size:.78rem">Mehrfachauswahl möglich</small></div>
-                    <div style="display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:.45rem"><label><input type="checkbox" name="preferred_days" value="Mo"> Mo</label><label><input type="checkbox" name="preferred_days" value="Di"> Di</label><label><input type="checkbox" name="preferred_days" value="Mi"> Mi</label><label><input type="checkbox" name="preferred_days" value="Do"> Do</label><label><input type="checkbox" name="preferred_days" value="Fr"> Fr</label></div>
-                    <fieldset><legend style="font-size:1rem;font-weight:600">Passende Uhrzeiten</legend><div style="display:flex;flex-wrap:wrap;gap:.5rem 1rem;margin-bottom:.45rem"><label><input type="checkbox" name="preferred_time_blocks" value="08:30–12:00"> 08:30–12:00</label><label><input type="checkbox" name="preferred_time_blocks" value="12:00–14:00"> 12:00–14:00</label><label><input type="checkbox" name="preferred_time_blocks" value="14:00–15:00"> 14:00–15:00</label><label><input type="checkbox" name="preferred_time_blocks" value="15:00–17:30"> 15:00–17:30 (Mo–Do)</label></div></fieldset>
-                    <fieldset><legend style="font-size:1rem;font-weight:600">Verordnung vorhanden?</legend><label class="mr-3"><input type="radio" name="prescription_status" value="vorhanden"> Ja</label><label><input type="radio" name="prescription_status" value="nicht_vorhanden"> Nein</label></fieldset>
-                    <label for="anliegen">Ihr Anliegen (kurz)</label><textarea id="anliegen" name="concern" class="form-control mb-2" rows="2" maxlength="500" placeholder="Bitte keine ausführlichen medizinischen Befunde angeben." required></textarea>
-                    <fieldset class="mb-2"><legend style="font-size:1rem;font-weight:600">Anrede</legend><div style="display:flex;flex-wrap:wrap;gap:.7rem"><label><input type="radio" name="salutation" value="Herr"> Herr</label><label><input type="radio" name="salutation" value="Frau"> Frau</label><label><input type="radio" name="salutation" value="Ohne Anrede"> Ohne Anrede</label></div></fieldset>
-                    <div class="row">
-                      <div class="col-sm-6"><input id="vorname-kuerzel" name="first_name_initials" class="form-control mb-2" autocomplete="off" placeholder="Vorname: 3 Buchstaben" aria-label="Erste drei Buchstaben des Vornamens" required></div>
-                      <div class="col-sm-6"><input id="kuerzel" name="surname_initials" class="form-control mb-2" autocomplete="off" placeholder="Nachname: 3 Buchstaben" aria-label="Erste drei Buchstaben des Nachnamens" required></div>
-                    </div>
-                    <label for="anfrage-email">E-Mail-Adresse</label><input id="anfrage-email" name="email" type="email" class="form-control mb-2" autocomplete="email" required>
-                    <label for="anfrage-telefon">Telefonnummer</label><input id="anfrage-telefon" name="phone" type="tel" class="form-control mb-2" autocomplete="tel" maxlength="30" placeholder="z. B. 0221 1234567">
-                    <label style="display:flex;gap:.5rem;align-items:flex-start;font-size:.85rem;margin-top:.5rem"><input id="privacy-consent" name="privacy_consent" type="checkbox" required> <span>Ich habe die <a href="datenschutz.html" target="_blank" rel="noopener">Datenschutzerklärung</a> gelesen und stimme der Verarbeitung meiner Angaben zur Kontaktaufnahme zu.</span></label>
-                    <p style="font-size:.85rem;margin-bottom:0">Ihre Angaben werden ausschließlich zur Kontaktaufnahme und zur Prüfung der Terminmöglichkeiten verwendet.</p>
-                    <button id="termin-submit" type="submit" class="btn btn-success btn-block">Interesse anmelden</button>
-                    </fieldset>
-                    <p id="termin-hinweis" style="font-size:.85rem;margin-top:.7rem">Ihre Anfrage stellt keine verbindliche Terminvereinbarung dar.</p>
-                    <p id="termin-status" role="status" aria-live="polite" style="font-size:.85rem;margin-top:.7rem;margin-bottom:0"></p>
-                  </form>
+  <div class="appointment-grid">
+    <fieldset>
+      <legend>Passende Wochentage</legend>
+      <small>Mehrfachauswahl möglich</small>
+      <div class="option-list">
+        <label><input type="checkbox" name="preferred_days" value="Mo"> Mo</label>
+        <label><input type="checkbox" name="preferred_days" value="Di"> Di</label>
+        <label><input type="checkbox" name="preferred_days" value="Mi"> Mi</label>
+        <label><input type="checkbox" name="preferred_days" value="Do"> Do</label>
+        <label><input type="checkbox" name="preferred_days" value="Fr"> Fr</label>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Passende Uhrzeiten</legend>
+      <div class="option-list">
+        <label><input type="checkbox" name="preferred_time_blocks" value="08:30–12:00"> 08:30–12:00</label>
+        <label><input type="checkbox" name="preferred_time_blocks" value="12:00–14:00"> 12:00–14:00</label>
+        <label><input type="checkbox" name="preferred_time_blocks" value="14:00–15:00"> 14:00–15:00</label>
+        <label><input type="checkbox" name="preferred_time_blocks" value="15:00–17:30"> 15:00–17:30 (Mo–Do)</label>
+      </div>
+    </fieldset>
+  </div>
+  <div class="details-grid">
+    <fieldset>
+      <legend>Verordnung vorhanden?</legend>
+      <div class="option-list">
+        <label><input type="radio" name="prescription_status" value="vorhanden"> Ja</label>
+        <label><input type="radio" name="prescription_status" value="nicht_vorhanden"> Nein</label>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Anrede</legend>
+      <div class="option-list">
+        <label><input type="radio" name="salutation" value="Herr"> Herr</label>
+        <label><input type="radio" name="salutation" value="Frau"> Frau</label>
+        <label><input type="radio" name="salutation" value="Ohne Anrede"> Ohne Anrede</label>
+      </div>
+    </fieldset>
+  </div>
+  <label for="anliegen">Ihr Anliegen (kurz)</label>
+  <textarea id="anliegen" name="concern" class="form-control" rows="2" maxlength="500" placeholder="Bitte keine ausführlichen medizinischen Befunde angeben." required></textarea>
+  <div class="identity-grid">
+    <input id="vorname-kuerzel" name="first_name_initials" class="form-control" autocomplete="off" placeholder="Vorname: 3 Buchstaben" aria-label="Erste drei Buchstaben des Vornamens" required>
+    <input id="kuerzel" name="surname_initials" class="form-control" autocomplete="off" placeholder="Nachname: 3 Buchstaben" aria-label="Erste drei Buchstaben des Nachnamens" required>
+  </div>
+  <div class="contact-grid">
+    <div><label for="anfrage-email">E-Mail-Adresse</label><input id="anfrage-email" name="email" type="email" class="form-control" autocomplete="email" required></div>
+    <div><label for="anfrage-telefon">Telefonnummer</label><input id="anfrage-telefon" name="phone" type="tel" class="form-control" autocomplete="tel" maxlength="30" placeholder="z. B. 0221 1234567"></div>
+  </div>
+  <label class="privacy-choice"><input id="privacy-consent" name="privacy_consent" type="checkbox" required> <span>Ich habe die <a href="datenschutz.html" target="_blank" rel="noopener">Datenschutzerklärung</a> gelesen und stimme der Verarbeitung meiner Angaben zur Kontaktaufnahme zu.</span></label>
+  <p class="form-privacy-note">Ihre Angaben werden ausschließlich zur Kontaktaufnahme und zur Prüfung der Terminmöglichkeiten verwendet.</p>
+  <button id="termin-submit" type="submit" class="btn btn-success btn-block">Interesse anmelden</button>
+  <p id="termin-hinweis">Ihre Anfrage stellt keine verbindliche Terminvereinbarung dar.</p>
+  <p id="termin-status" role="status" aria-live="polite"></p>
+</form>
                 </div>
         </div>
       </div>
