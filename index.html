@@ -24,7 +24,7 @@
 <meta property="og:locale" content="de_DE">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"MedicalBusiness","@id":"https://www.ergotherapieinkoeln.de/#organization","name":"Acta Est Ergotherapie","url":"https://www.ergotherapieinkoeln.de/","email":"info@actaest.de","telephone":"+4922349372102","image":"https://www.ergotherapieinkoeln.de/img/antonios.webp","logo":"https://www.ergotherapieinkoeln.de/img/logo.svg","description":"Praxis für Ergotherapie in Köln im Agnesviertel am Ebertplatz","address":{"@type":"PostalAddress","streetAddress":"Sudermanstraße 1","postalCode":"50670","addressLocality":"Köln","addressCountry":"DE"},"areaServed":{"@type":"City","name":"Köln"},"founder":{"@id":"https://www.ergotherapieinkoeln.de/ueber-mich.html#person"}}</script>
 <meta property="og:site_name" content="Acta Est Ergotherapie Köln">
-<link rel="stylesheet" href="css/index-page.css?v=20261228-3">
+<link rel="stylesheet" href="css/index-page.css?v=20261228-4">
 
 </head>
 <body>
@@ -109,9 +109,8 @@
       <legend>Passende Uhrzeiten</legend>
       <div class="option-list">
         <label><input type="checkbox" name="preferred_time_blocks" value="08:30–12:00"> 08:30–12:00</label>
-        <label><input type="checkbox" name="preferred_time_blocks" value="12:00–14:00"> 12:00–14:00</label>
-        <label><input type="checkbox" name="preferred_time_blocks" value="14:00–15:00"> 14:00–15:00</label>
-        <label><input type="checkbox" name="preferred_time_blocks" value="15:00–17:30"> 15:00–17:30 (Mo–Do)</label>
+        <label><input type="checkbox" name="preferred_time_blocks" value="12:00–15:00"> 12:00–15:00</label>
+        <label><input type="checkbox" name="preferred_time_blocks" value="15:00–17:00"> 15:00–17:00</label>
       </div>
     </fieldset>
   </div>
@@ -135,8 +134,8 @@
   <label for="anliegen">Ihr Anliegen (kurz)</label>
   <textarea id="anliegen" name="concern" class="form-control" rows="2" maxlength="500" placeholder="Bitte keine ausführlichen medizinischen Befunde angeben." required></textarea>
   <div class="identity-grid">
-    <input id="vorname-kuerzel" name="first_name_initials" class="form-control" autocomplete="off" placeholder="Vorname: 3 Buchstaben" aria-label="Erste drei Buchstaben des Vornamens" required>
-    <input id="kuerzel" name="surname_initials" class="form-control" autocomplete="off" placeholder="Nachname: 3 Buchstaben" aria-label="Erste drei Buchstaben des Nachnamens" required>
+    <div><label for="vorname-kuerzel">Vorname (erste 3 Buchstaben)</label><input id="vorname-kuerzel" name="first_name_initials" class="form-control" autocomplete="off" minlength="3" maxlength="3" pattern="\p{L}{3}" title="Bitte genau drei Buchstaben eingeben." required></div>
+    <div><label for="kuerzel">Nachname (erste 3 Buchstaben)</label><input id="kuerzel" name="surname_initials" class="form-control" autocomplete="off" minlength="3" maxlength="3" pattern="\p{L}{3}" title="Bitte genau drei Buchstaben eingeben." required></div>
   </div>
   <div class="contact-grid">
     <div><label for="anfrage-email">E-Mail-Adresse</label><input id="anfrage-email" name="email" type="email" class="form-control" autocomplete="email" required></div>
