@@ -1722,3 +1722,14 @@ li.nav-item {
   line-height: 1.5;
   font-weight: 600;
 }
+
+/* Prose remains readable across stories, FAQ, interview and legal pages. */
+.editorial-content p, .story-content p, .story-intro, .therapy-intro,
+.therapy-description p, .work-program p, .work-distinctions p,
+#alltagsgeschichten .lead, #about .text-left p, #interview details p,
+#faq details p, .legal-content p {
+  text-align: left !important;
+  text-align-last: auto;
+  hyphens: manual;
+  overflow-wrap: break-word;
+}
