@@ -6608,7 +6608,7 @@ li.nav-item .btn-white {
   color: #46484a; }
 
 .cover-1 {
-  background: #2b2d34 url(../img/cover-bg-1.jpg) center;
+  background: #2b2d34;
   background-size: cover;
   min-height: 50rem;
   height: auto;
@@ -6698,7 +6698,7 @@ li.nav-item .btn-white {
       color: #59a0d7; }
 
 .cover-4 {
-  background: #2b2d34 url(../img/cover-bg-4.jpg) center;
+  background: #2b2d34;
   background-size: cover;
   min-height: 50rem;
   height: auto;
@@ -6865,7 +6865,7 @@ li.nav-item .btn-white {
     width: 100%; }
 
 .cta-3 {
-  background: #2b2d34 url(../img/cover-bg-2.jpg) center;
+  background: #2b2d34;
   background-size: cover;
   color: #fff;
   padding: 5rem 0;
@@ -6877,7 +6877,6 @@ li.nav-item .btn-white {
     margin: 0 auto; }
 
 .cta-4 {
-  background: #2b2d34 url(../img/cover-bg-3.jpg) center;
   background: #2b2d34;
   background-size: cover;
   color: #fff;
@@ -7423,7 +7422,7 @@ li.nav-item .btn-white {
 
 .testimonial-4 {
   padding: 8rem 0;
-  background: #2b2d34 url(../img/cover-bg-3.jpg) center;
+  background: #2b2d34;
   background-size: cover; }
   .testimonial-4 .quote-text {
     font-size: 1.8rem;
@@ -7737,7 +7736,7 @@ section[aria-label="Datenschutzeinstellungen"] a[href="datenschutz.html"] { text
 @media(max-width:991.98px){.schwerpunkt-links{position:static;min-width:min(300px,calc(100vw - 64px))}}
 
 .editorial-content p,.story-content p,.story-intro,.therapy-intro,.therapy-description p,.work-program p,.work-distinctions p,#alltagsgeschichten .lead,#about .text-left p,#interview details p,#faq details p,.legal-content p{
-  text-align:justify!important;text-align-last:left;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word;
+  text-align:left!important;text-align-last:auto;hyphens:manual;-webkit-hyphens:manual;overflow-wrap:break-word;
 }
 .story-section-intro{max-width:880px;margin:0 auto 2rem;text-align:center}
 .story-section-intro h2{color:#01354A}
@@ -7790,3 +7789,27 @@ p.story-conclusion {
 
 /* Keep story deep links clear of the page header. */
 article[id], section[id], h2[id], h3[id], #angebote article[id] {scroll-margin-top:100px;}
+
+/* Shared practice banners. Keep these in the SCSS source and generated CSS. */
+.site-announcement {
+  background: #006600;
+  color: #fff;
+  text-align: center;
+  padding: 10px 16px;
+  font-size: 1rem;
+  font-weight: 600;
+}
+#inclusion-banner {
+  background: #f4f4f4;
+  color: #333;
+  padding: 12px 16px;
+  border-bottom: 1px solid #e5e5e5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 28px;
+  font-size: .95rem;
+  line-height: 1.5;
+  font-weight: 600;
+}

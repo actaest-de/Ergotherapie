@@ -1,0 +1,5 @@
+/* Page-specific styles for kinder.html. */
+#angebote {padding-top: 2rem;} #angebote article {scroll-margin-top: 24px;} #angebote article .text-left p, #angebote .lead {text-align: left;hyphens:auto;-webkit-hyphens:auto;} @media(max-width:767.98px){#angebote h2{font-size:2rem;line-height:1.2;}}
+
+#angebote .story-content h2{font-size:1.75rem;line-height:1.3}
+@media(max-width:767.98px){#angebote .story-content h2{font-size:1.5rem}}

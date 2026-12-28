@@ -1,0 +1,86 @@
+/* Page-specific styles for faq.html. */
+#faq{padding:32px 16px!important;min-height:0!important} #faq .container{max-width:850px;padding:0!important} #faq h1{font-size:2rem;text-align:center;margin:0} #faq h2{font-size:1.3rem;margin:28px 0 12px} #faq details{border-bottom:1px solid #ddd;padding:14px 0} #faq summary{cursor:pointer;font-weight:600;line-height:1.5} #faq details p{text-align: left;hyphens:auto;-webkit-hyphens:auto;margin:12px 0 0} #faq .divider{margin:24px auto!important}
+
+.faq-sources {
+    margin-top: 2rem;
+    padding: 1.4rem 1.5rem;
+    background: #fcfdfc;
+    border: 1px solid rgba(0, 102, 0, 0.16);
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(1, 53, 74, 0.05);
+  }
+
+  .faq-sources h2 {
+    margin: 0 0 1rem;
+    color: #006600;
+    font-size: 1.3rem;
+    font-weight: 600;
+  }
+
+  .faq-sources-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 1.8rem;
+  }
+
+  .faq-sources-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .faq-sources-list li {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.9fr);
+    gap: 0.75rem;
+    align-items: center;
+    padding: 0.55rem 0;
+    border-bottom: 1px solid rgba(1, 53, 74, 0.09);
+    color: #4b555d;
+    font-size: 0.92rem;
+    line-height: 1.4;
+  }
+
+  .faq-sources-list li:last-child {
+    border-bottom: 0;
+  }
+
+  .faq-sources-list a {
+    color: #01354A;
+    text-align: right;
+    text-decoration: underline;
+    text-decoration-color: rgba(1, 53, 74, 0.3);
+    text-underline-offset: 3px;
+  }
+
+  .faq-sources-list a:hover {
+    color: #006600;
+    text-decoration-color: #006600;
+  }
+
+  .faq-sources-list a:focus-visible {
+    outline: 2px solid #006600;
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  @media (max-width: 767px) {
+    .faq-sources-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .faq-sources {
+      padding: 1.2rem;
+    }
+
+    .faq-sources-list li {
+      grid-template-columns: 1fr;
+      gap: 0.2rem;
+    }
+
+    .faq-sources-list a {
+      text-align: left;
+    }
+  }
