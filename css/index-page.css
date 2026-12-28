@@ -104,6 +104,8 @@ a.praxis-contact svg {flex-shrink:0;color:#fff;}
 @media (max-width: 575.98px) {
   #termininteresse .appointment-grid,
   #termininteresse .details-grid,
-  #termininteresse .identity-grid,
-  #termininteresse .contact-grid { grid-template-columns: 1fr; }
+  #termininteresse .identity-grid { grid-template-columns: 1fr; }
 }
+
+#termininteresse .identity-grid label { display: block; margin: 0 0 .2rem; }
+#termininteresse .contact-grid > div { min-width: 0; }
