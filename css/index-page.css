@@ -78,3 +78,6 @@ a.praxis-contact svg {flex-shrink:0;color:#fff;}
 #alltagsgeschichten .story-label a[href]{color:#006600!important;text-decoration:underline;text-underline-offset:.15em}
 #alltagsgeschichten .story-label a[href]:focus-visible{outline:2px solid #006600;outline-offset:3px}
 @media(max-width:767.98px){#alltagsgeschichten .story-section-intro h2{font-size:1.75rem}}
+
+/* Keep the brand visible without crowding the enquiry form. */
+.cover-2 .logo .unified-brand-logo { max-width: 340px !important; }
