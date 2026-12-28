@@ -4,7 +4,7 @@ Acta Est Ergotherapie im Agnesviertel, direkt am Ebertplatz.
 
 ## Website structure
 
-The site is served as static HTML from the `gh-pages` branch. The base styles are in `scss/style.scss` and the generated `css/style.css`. Keep both in sync when changing shared base styles.
+The site is served as static HTML from the `gh-pages` branch. The active base stylesheet is `css/style.css`. `scss/style.scss` is the older Bootstrap source and does not yet include every later site rule. Do not rebuild it over the active CSS without migrating those rules. Keep shared fixes in both files until that migration is done.
 
 - `css/praxis-shared.css`: shared subpage header and contact controls.
 - `css/*-page.css`: page-specific layout and content styles.
