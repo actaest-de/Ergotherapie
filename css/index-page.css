@@ -3,7 +3,7 @@
 #angebote article .text-left p, #about .text-left p,
 #angebote > .container > .text-center > p, #contact p { text-align: left; }
 #address-social.content-5 { padding: 24px 0 0 !important; min-height: 0 !important; margin: 0 !important; }
-#address-social > .container { padding: 0 16px !important; margin: 0 !important; }
+#address-social > .container { padding: 0 16px !important; margin-left: auto !important; margin-right: auto !important; }
 #address-social .lead { margin: 0 !important; }
 #address-social .divider { margin: 20px auto 0 !important; }
 #address-social #section-transition { margin: 24px auto 0 !important; }
@@ -81,3 +81,29 @@ a.praxis-contact svg {flex-shrink:0;color:#fff;}
 
 /* Keep the brand visible without crowding the enquiry form. */
 .cover-2 .logo .unified-brand-logo { max-width: 340px !important; }
+
+/* Compact enquiry form: keep every choice visible and keyboard accessible. */
+#termininteresse { display: grid; gap: .55rem; }
+#termininteresse fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
+#termininteresse legend { width: auto; margin: 0 0 .25rem; font-size: 1rem; font-weight: 600; }
+#termininteresse small { display: block; margin-bottom: .2rem; font-size: .875rem; }
+#termininteresse .appointment-grid,
+#termininteresse .details-grid,
+#termininteresse .identity-grid,
+#termininteresse .contact-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem 1rem; }
+#termininteresse .option-list { display: flex; flex-wrap: wrap; gap: .3rem .7rem; }
+#termininteresse .option-list label { margin: 0; white-space: nowrap; }
+#termininteresse .form-control { width: 100%; margin: 0; }
+#termininteresse label[for="anliegen"],
+#termininteresse .contact-grid label { margin: 0 0 .2rem; }
+#termininteresse .privacy-choice { display: flex; gap: .5rem; align-items: flex-start; margin: .2rem 0 0; font-size: .875rem; }
+#termininteresse .privacy-choice input { flex: 0 0 auto; margin-top: .25rem; }
+#termininteresse .form-privacy-note,
+#termininteresse #termin-hinweis,
+#termininteresse #termin-status { margin: 0; font-size: .875rem; }
+@media (max-width: 575.98px) {
+  #termininteresse .appointment-grid,
+  #termininteresse .details-grid,
+  #termininteresse .identity-grid,
+  #termininteresse .contact-grid { grid-template-columns: 1fr; }
+}
