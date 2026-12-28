@@ -1,0 +1,80 @@
+/* Page-specific styles for index.html. */
+/* Home: spacing, typography and visual hierarchy. */
+#angebote article .text-left p, #about .text-left p,
+#angebote > .container > .text-center > p, #contact p { text-align: left; }
+#address-social.content-5 { padding: 24px 0 0 !important; min-height: 0 !important; margin: 0 !important; }
+#address-social > .container { padding: 0 16px !important; margin: 0 !important; }
+#address-social .lead { margin: 0 !important; }
+#address-social .divider { margin: 20px auto 0 !important; }
+#address-social #section-transition { margin: 24px auto 0 !important; }
+#angebote.content-5 { padding-top: 24px !important; min-height: 0 !important; margin-top: 0 !important; }
+#angebote > .container, #angebote > .container > .text-center { padding-top: 0 !important; margin-top: 0 !important; }
+#angebote > .container > .text-center > h2 { margin-top: 0 !important; padding-top: 0 !important; }
+#top .professional-memberships span { color: #01354A; }
+@media (max-width: 767.98px) {
+  #angebote > .container > .text-center > h2 { font-size: 2rem; line-height: 1.2; }
+}
+
+@media (max-width: 991.98px) {
+  #top .cover-2 { overflow-x: clip; }
+  #top .cover-2 .cover-container { display: block; width: 100%; max-width: 100%; }
+  #top .cover-2 .cover-inner { display: block; width: 100%; min-width: 0; }
+  #top .cover-2 .cover-inner .row > [class*="col-"] { min-width: 0; max-width: 100%; }
+  #top .cover-2 fieldset { min-width: 0; }
+  #top .cover-2 .logo img { max-width: 100%; height: auto; }
+}
+
+@font-face{font-family:Caveat;src:url('../fonts/Caveat.ttf') format('truetype');font-style:normal;font-weight:400;font-display:swap}@font-face{font-family:Caveat;src:url('../fonts/caveat-latin-ext-400-normal.woff2') format('woff2');font-style:normal;font-weight:400;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:Caveat;src:url('../fonts/caveat-latin-400-normal.woff2') format('woff2');font-style:normal;font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}.hero-signature{font-family:Caveat,cursive!important;font-size:1.75rem!important;font-weight:400!important;letter-spacing:.75px;color:#702F40!important;opacity:1;transform:skewX(7deg);line-height:1.2;margin-bottom:.85rem}
+
+/* Approved hero and navigation text contrast; background unchanged. */
+#top .cover-2 .cover-inner .logo > p:not(.hero-signature),
+#top .cover-2 .cover-inner .logo > h1,
+#top .cover-2 .professional-memberships > p,
+#top .cover-2 .navbar-dark .navbar-nav .nav-link {
+  color: #01354A !important;
+}
+
+/* Approved mobile hamburger: brand blue with white lines. */
+#top .cover-2 .navbar-dark .navbar-toggler {
+  background-color: #01354A;
+  border-color: #01354A;
+}
+#top .cover-2 .navbar-dark .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='%23FFFFFF' stroke-linecap='round' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+a.praxis-contact.btn {
+ display:inline-flex !important; align-items:center; justify-content:center; gap:8px;
+ box-sizing:border-box; min-width:180px; min-height:52px; padding:10px 20px !important;
+ color:#fff !important; background:#006600 !important; border:1px solid #006600 !important;
+ border-radius:11px !important; font-size:20px !important; font-weight:700 !important;
+ line-height:1.2 !important; text-decoration:none !important;
+}
+a.praxis-contact.btn:hover,a.praxis-contact.btn:active {background:#004D00 !important;border-color:#004D00 !important;}
+a.praxis-contact.btn:focus-visible {outline:3px solid #01354A;outline-offset:3px;}
+a.praxis-contact svg {flex-shrink:0;color:#fff;}
+.praxis-social {display:flex;align-items:center;gap:4px;margin-top:12px;}
+#contact a.praxis-social-link {display:inline-flex;align-items:center;justify-content:center;gap:10px;width:auto;height:auto;min-height:48px;padding:10px 16px;background:#B82064;color:#fff !important;border:1px solid #fff;border-radius:8px;font-weight:600;text-decoration:none;box-sizing:border-box;}
+#contact a.praxis-social-link:hover,#contact a.praxis-social-link:focus {background:#94194f;color:#fff !important;text-decoration:none;}
+.praxis-social-link span {display:flex;align-items:center;justify-content:center;width:26px;height:26px;flex-shrink:0;color:#fff;}
+.praxis-social-link:focus-visible {outline:2px solid #fff;outline-offset:2px;}
+
+#contact .praxis-map-links {display:flex;flex-wrap:wrap;gap:10px;margin:0 0 1rem}
+#contact .praxis-map-links a.praxis-map-link {display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;padding:8px 16px;background:#fff!important;color:#01354A!important;border:1px solid #fff;border-radius:11px;font-size:18px;font-weight:700;text-decoration:none;box-shadow:none}
+#contact .praxis-map-links a.praxis-map-link:hover {background:#e8f1f5!important}
+#contact .praxis-map-links a.praxis-map-link:focus-visible {outline:3px solid #fff;outline-offset:3px}
+#contact .praxis-map-link svg {flex-shrink:0}
+
+.cover-2 .cover-container{display:block;width:100%;max-width:100%;min-height:0}.cover-2 .cover-inner{display:block;width:100%;min-width:0}.cover-2 .cover-inner>.row{align-items:flex-start;padding-top:32px!important}.cover-2 .cover-inner .logo{margin-left:0!important;margin-right:0!important;padding-top:0!important;margin-top:0!important;min-width:0}.cover-2 .logo .unified-brand-logo{display:block;width:100%;max-width:400px!important;height:auto;margin:0 auto 12px!important}.cover-2 .logo .ergo-brand-slogan{color:#01354A}
+
+#top .cover-2 .cover-inner .logo .unified-brand-logo{margin:0 auto 12px!important;display:block!important}
+#top .cover-2 .cover-inner .logo .hero-signature{display:block!important;width:100%!important;text-align:center!important;padding:0!important;margin:0 auto .85rem!important;font-family:Caveat,cursive!important;font-size:28px!important;font-weight:400!important;font-style:normal!important;letter-spacing:.75px!important;line-height:1.2!important;color:#702F40!important;transform:skewX(7deg)!important}
+
+#alltagsgeschichten .story-index-compact{margin:1rem 0 0;padding:.75rem 0 0;border-bottom:0;font-size:.95rem;line-height:1.45}
+#alltagsgeschichten .story-index-compact h4{margin:0 0 .4rem;font-size:1rem;color:#01354A}
+#alltagsgeschichten .story-index-compact li{margin:.3rem 0}
+
+#alltagsgeschichten .story-section-intro h2{font-size:2rem;line-height:1.3}
+#alltagsgeschichten .story-label a[href]{color:#006600!important;text-decoration:underline;text-underline-offset:.15em}
+#alltagsgeschichten .story-label a[href]:focus-visible{outline:2px solid #006600;outline-offset:3px}
+@media(max-width:767.98px){#alltagsgeschichten .story-section-intro h2{font-size:1.75rem}}
