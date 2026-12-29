@@ -6628,7 +6628,7 @@ li.nav-item .btn-white {
     margin: 0 auto; }
 
 .cover-2 {
-  background: #aaa;
+  background: #ccc;
   background-size: cover;
   height: auto;
   border-radius: 0;
@@ -6664,7 +6664,7 @@ li.nav-item .btn-white {
     min-height: 44rem;
     margin: 0 auto; }
   .cover-2 .logo {
-    background: radial-gradient(circle at center, #f7f7f8 0, #aaa 60%); }
+    background: radial-gradient(circle at center, #f7f7f8 0, #ccc 60%); }
     .cover-2 .logo img {
       filter: drop-shadow(0px 1px 3px #999); }
 
