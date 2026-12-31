@@ -7816,3 +7816,8 @@ article[id], section[id], h2[id], h3[id], #angebote article[id] {scroll-margin-t
   line-height: 1.5;
   font-weight: 600;
 }
+
+
+/* Project icons in the Weitere Projekte dropdown. */
+.schwerpunkt-links a.project-nav-link{display:flex;align-items:center;gap:8px}
+.project-nav-link img{display:block;width:22px;height:22px;object-fit:contain;flex-shrink:0}
