@@ -109,3 +109,68 @@ a.praxis-contact svg {flex-shrink:0;color:#fff;}
 
 #termininteresse .identity-grid label { display: block; margin: 0 0 .2rem; }
 #termininteresse .contact-grid > div { min-width: 0; }
+
+
+/* Startseite: verlinkte Indikationen und klinische Hinweise zu den Geschichten. */
+#alltagsgeschichten .diagnosis-bar {
+  margin: 1.25rem 0 1.5rem;
+  padding: 1rem;
+  border-radius: 10px;
+  background: #e8e7e9;
+}
+#alltagsgeschichten .diagnosis-bar h3 {
+  margin: 0 0 .85rem;
+  color: #40354d;
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
+}
+#alltagsgeschichten .diagnosis-tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: .5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#alltagsgeschichten .diagnosis-tags li {
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+}
+#alltagsgeschichten .diagnosis-tags a {
+  display: block;
+  padding: .5rem .75rem;
+  border: 1px solid #b9b1c1;
+  border-radius: 7px;
+  background: #f7f6f8;
+  color: #40354d !important;
+  font-size: .95rem;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+#alltagsgeschichten .diagnosis-tags a:hover,
+#alltagsgeschichten .diagnosis-tags a:focus-visible {
+  background: #ded9e3;
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+#alltagsgeschichten .diagnosis-tags a:focus-visible {
+  outline: 2px solid #40354d;
+  outline-offset: 3px;
+}
+#alltagsgeschichten .story-label .story-indication {
+  color: #40354d;
+}
+#alltagsgeschichten .story-index-indication {
+  font-weight: 700;
+}
+@media (max-width: 575.98px) {
+  #alltagsgeschichten .diagnosis-bar { padding: .85rem .65rem; }
+  #alltagsgeschichten .diagnosis-tags { gap: .4rem; }
+}
